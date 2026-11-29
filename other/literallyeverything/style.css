@@ -1,0 +1,16 @@
+body {
+    font-family: "Jost", sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;  /* Stacks items vertically instead of side-by-side */
+    justify-content: center; /* Centers the stack vertically on the screen */
+    align-items: center;     /* Centers each item horizontally */
+    text-align: center;      /* Centers multi-line text inside each element */
+    gap: 10px;               /* Adds clean spacing between the elements */
+  }
+
+  /* Optional: Removes default browser spacing so 'gap' controls everything */
+  h1, p {
+    margin: 0;
+  }
