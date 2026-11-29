@@ -118,7 +118,7 @@ img {
   left: 50%;
   transform: translate(-50%, -50%);
   height: 200px;
-  width: 725px;
+  width: 785px;
   z-index: -1;
   border: 1px solid #000;
 
@@ -160,5 +160,5 @@ h1, p {
   color: #ffffff;
 
 }
-
+ 
 }
