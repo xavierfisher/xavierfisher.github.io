@@ -1,5 +1,5 @@
 body {
-background-color: black;
+background-color: rgb(29, 29, 29);
 
 img.banner {
     position: absolute;
@@ -8,11 +8,51 @@ img.banner {
     left: 0;
     right: 0;
     top: 0;
-    
+    z-index: -1;
+    border-bottom: 3px solid rgb(20, 20, 20);
 
 
 
 }
 
+img.logo {
+
+position: absolute;
+width:auto;
+height: 100px;
+right: 5px;
+top: 7px;
+
+
+
+}
+
+
+
+img.nothing {
+position: absolute;
+width:auto;
+height: 150px;
+bottom: 130px;
+right: 200px;
+
+
+}
+
+
+
+
+
+a {
+
+postion: absolute;
+    font-family: "Jost", sans-serif;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    color: #ffffff;
+    text-decoration: none;
+
+}
 
 }
