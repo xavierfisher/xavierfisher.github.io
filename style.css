@@ -68,29 +68,133 @@ div.button-container-and-tag {
 }
 
 
-div.stuff-on-the-navbar {
-
-img {
-position: fixed;
-top: 7px;
-left: 10px;
-height: 31px;
-}
-  
-}
-
 .navbar {
-
-position: fixed;
-top: 0px;
-left: 0px;
-right: 0px;
-margin: 0;
-width: 100vw;
-height: 45px;
-border-bottom: 1px solid #000;
-
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 45px;
+    box-sizing: border-box;
+    margin: 0;
+    border-bottom: 1px solid #000;
+    /* <-- Edit the rgba() values on the next line to change the navbar tint. */
+    background: linear-gradient(rgba(128, 128, 128, 0.18), rgba(128, 128, 128, 0.18)), url("https://xavierfisher.uk/assets/button/buttonbg.png") center / cover no-repeat;
 }
+
+.navbar-home {
+    position: absolute;
+    top: 7px;
+    left: 10px;
+    display: block;
+    height: 31px;
+}
+
+.navbar-home img {
+    display: block;
+    height: 31px;
+    width: auto;
+}
+
+.navbar-button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 26px;
+    box-sizing: border-box;
+    padding: 0 9px;
+    border: 1px solid #000;
+    /* <-- Edit the rgba() values on the next line to change the button tint. */
+    background: linear-gradient(rgba(128, 128, 128, 0.18), rgba(128, 128, 128, 0.18)), url("https://xavierfisher.uk/assets/button/buttonbg.png") center / cover no-repeat;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    color: #fff;
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.navbar-button-pulse1::after,
+.navbar-button-pulse2::after,
+.navbar-button-pulse3::after,
+.navbar-button-pulse4::after {
+    content: "";
+    position: absolute;
+    right: 9px;
+    bottom: 3px;
+    left: 9px;
+    border-radius: 999px;
+    animation: pulse-glow 1.2s ease-in-out infinite;
+}
+
+.navbar-button-pulse1::after {
+    height: 1px;
+    color: #fff;
+    background: currentColor;
+    box-shadow: 0 0 3px 1px currentColor;
+}
+
+.navbar-button-pulse2::after {
+    height: 2px;
+    color: #fff;
+    background: currentColor;
+    box-shadow: 0 0 3px 1px currentColor;
+}
+
+.navbar-button-pulse3::after {
+    height: 1px;
+    color: #fff;
+    background: currentColor;
+    box-shadow: 0 0 3px 1px currentColor;
+}
+
+.navbar-button-pulse4::after {
+    height: 2px;
+    color: #fff;
+    background: currentColor;
+    box-shadow: 0 0 3px 1px currentColor;
+}
+
+@keyframes pulse-glow {
+    0%,
+    100% {
+        opacity: 0.45;
+        box-shadow: 0 0 2px 1px currentColor;
+    }
+
+    50% {
+        opacity: 1;
+        box-shadow: 0 0 7px 2px currentColor;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .navbar-button-pulse1::after,
+    .navbar-button-pulse2::after,
+    .navbar-button-pulse3::after,
+    .navbar-button-pulse4::after {
+        animation: none;
+        opacity: 1;
+    }
+}
+
+.navbar-clickables {
+    position: absolute;
+    top: 9px;
+    right: 10px;
+    display: flex;
+    gap: 14px;
+}
+
+.navbar-button-set {
+    display: flex;
+    gap: 6px;
+}
+
+ 
 
 div.infobg {
 
@@ -162,3 +266,91 @@ h1, p {
 }
  
 }
+
+div.links{
+
+img {
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 150px;
+  width: 200px;
+  z-index: -1;
+  border: 1px solid #000;
+
+}
+
+h1 {
+  color: #ffffff;
+
+
+}
+
+p {
+  color: #ffffff;
+ 
+ 
+}
+
+}
+
+div.projects{
+
+img {
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 150px;
+  width: 200px;
+  z-index: -1;
+  border: 1px solid #000;
+
+}
+
+h1 {
+  color: #ffffff;
+
+
+}
+
+p {
+  color: #ffffff;
+ 
+ 
+}
+
+}
+
+div.extra{
+
+img {
+
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 150px;
+  width: 200px;
+  z-index: -1;
+  border: 1px solid #000;
+
+}
+
+h1 {
+  color: #ffffff;
+
+
+}
+
+p {
+  color: #ffffff;
+ 
+ 
+}
+
+}
+
