@@ -14,7 +14,20 @@
 "https://w.wallhaven.cc/full/n6/wallhaven-n6z7rq.jpg",
 "https://w.wallhaven.cc/full/nz/wallhaven-nz73mj.jpg",
 "https://w.wallhaven.cc/full/13/wallhaven-13xeow.jpg",
-"https://w.wallhaven.cc/full/8o/wallhaven-8oo8ko.jpg"
+"https://w.wallhaven.cc/full/8o/wallhaven-8oo8ko.jpg",
+"https://w.wallhaven.cc/full/vm/wallhaven-vmpyl5.jpg",
+"https://w.wallhaven.cc/full/2k/wallhaven-2k8p56.jpg",
+"https://w.wallhaven.cc/full/r7/wallhaven-r7vxk1.jpg",
+"https://w.wallhaven.cc/full/e8/wallhaven-e8v26r.jpg",
+"https://w.wallhaven.cc/full/nr/wallhaven-nrk3g1.jpg",
+"https://w.wallhaven.cc/full/j8/wallhaven-j8k9rp.jpg",
+"https://w.wallhaven.cc/full/k9/wallhaven-k9qp6m.jpg",
+"https://w.wallhaven.cc/full/ne/wallhaven-ne7lmr.jpg",
+"https://w.wallhaven.cc/full/48/wallhaven-4865mj.jpg",
+"https://w.wallhaven.cc/full/r2/wallhaven-r23o2j.jpg",
+"https://w.wallhaven.cc/full/nm/wallhaven-nmzwvk.jpg",
+"https://w.wallhaven.cc/full/0w/wallhaven-0w1dj6.jpg",
+"https://w.wallhaven.cc/full/x1/wallhaven-x1erzv.jpg"
  ];
 
   var FADE_MS = 500;
